@@ -1,4 +1,6 @@
-# Custom MOTD for linux server (custom)[]
+# Custom MOTD for linux server
+
+filename : custom-motd.sh
 
 ⚡ VIKING SERVER – Custom SSH MOTD Dashboard
 
